@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="so">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f6f2" />
+    <meta
+      name="description"
+      content="Ka dukaamayso alaab qurux badan oo maalin kasta faa'iido leh."
+    />
+    <title>Dukaan xaaji ciise | Alaab kuu gaar ah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/shop.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      Gaarsiin Dire Dawa gudaheeda <strong>EBR 300</strong> · Dalabka ka badan EBR
+      5,000 waa bilaash
+    </div>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home"
+          ><span class="brand-icon"><i class="bi bi-bag-heart-fill"></i></span
+          ><span
+            >Dukaanka ducaysane<span class="brand-accent"> SUPER</span
+            ><small>ALAAB MAALINLE AH</small></span
+          ></a
+        >
+        <div class="header-actions">
+          <a class="nav-link" href="#products">Alaabta</a
+          ><button
+            class="cart-button"
+            id="open-cart"
+            aria-label="Fur gaariga wax-iibsiga"
+          >
+            <i class="bi bi-bag"></i><span>Gaari</span><b id="cart-count">0</b>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow"
+              ><i class="bi bi-stars"></i> KU SOO DHAWOOW DUKAANKA DUCAYSANE</span
+            >
+            <h1>Deg deg siimo io hufnan.<br /><em>Maalin kasta.</em></h1>
+            <p>
+              Ka hel alaab si taxaddar leh loo doortay, qiimo ku raali geliya iyo dalab
+              fudud oo deg deg siimo leh adigoo gurigaaga ama goobtada shaqo jooga.
+            </p>
+            <a class="button button-dark" href="#products"
+              >Hadda wax iibso <i class="bi bi-arrow-down-right"></i
+            ></a>
+            <div class="hero-perks">
+              <span><i class="bi bi-truck"></i> Gaarsiin degdeg ah</span
+              ><span><i class="bi bi-shield-check"></i> Dalab fudud</span>
+            </div>
+          </div>
+          <div class="hero-art">
+            <img
+              src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=85"
+              alt="Alaab si qurux badan loo soo bandhigay dukaanka"
+            />
+            <div class="hero-sticker">
+              <i class="bi bi-heart-fill"></i
+              ><span>Doorashooyin<br />kuu wanaagsan</span>
+            </div>
+            <div class="hero-caption">Wax yar oo farxad badan ✳</div>
+          </div>
+        </div>
+      </section>
+      <section class="benefits">
+        <div class="container benefits-grid">
+          <div>
+            <i class="bi bi-truck"></i
+            ><span
+              ><strong>Gaarsiin la isku halayn karo</strong
+              ><small>Dire Dawa gudaheeda</small></span
+            >
+          </div>
+          <div>
+            <i class="bi bi-bag-check"></i
+            ><span
+              ><strong>Dalab sahlan</strong
+              ><small>Ku dar oo xaqiiji</small></span
+            >
+          </div>
+          <div>
+            <i class="bi bi-chat-dots"></i
+            ><span
+              ><strong>Caawimaad diyaar ah</strong
+              ><small>Nala soo xiriir</small></span
+            >
+          </div>
+        </div>
+      </section>
+      <section class="shop-section container" id="products">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">URURINTA DUKAANKA</span>
+            <h2>Alaab kuu fiican</h2>
+            <p>Dooro wax aad jeceshahay, si aad u cunto wax ad jeceshahay.</p>
+          </div>
+          <div class="product-tools">
+            <label class="search-box"
+              ><i class="bi bi-search"></i
+              ><input
+                id="product-search"
+                type="search"
+                placeholder="Raadi alaabta..."
+                aria-label="Raadi alaabta" /></label
+            ><select id="sort-products" aria-label="Kala hormari alaabta">
+              <option value="featured">Kuwa la doortay</option>
+              <option value="low">Qiimo: hoose ilaa sare</option>
+              <option value="high">Qiimo: sare ilaa hoose</option>
+            </select>
+          </div>
+        </div>
+        <div
+          class="category-list"
+          id="category-list"
+          aria-label="Qaybaha alaabta"
+        ></div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="empty-products" id="empty-products" hidden>
+          <i class="bi bi-search"></i>
+          <h3>Alaab lama helin</h3>
+          <p>Isku day erey kale ama dooro qayb kale.</p>
+        </div>
+      </section>
+      <section class="newsletter">
+        <div class="container newsletter-inner">
+          <div>
+            <span class="eyebrow eyebrow-light">DUKAANKA DUCAYSANE</span>
+            <h2>Alaab Tayo sare leh, qiimo ku raali geliya.</h2>
+            <p>Ku soo dhawoow dukaanka ducaysane ee online-ka ah.</p>
+          </div>
+          <a class="button button-white" href="#products"
+            >Eeg alaabta <i class="bi bi-arrow-right"></i
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#home"
+          ><span class="brand-icon"><i class="bi bi-bag-heart-fill"></i></span
+          ><span
+            >Dukaanka<span class="brand-accent">Ducaysane</span
+            ><small>ALAAB MAALIN LEH</small></span
+          ></a
+        >
+        <p>balanteenu waa ducaysane super market.</p>
+        <a href="mailto:hello@dukaanyar.example"
+          ><i class="bi bi-envelope"></i> hello ducaysane@gmail.com</a
+        >
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="current-year"></span> Dukaanka Ducaysane</span
+        ><span>Gaarsiin Dire Dawa gudaheeda · EBR</span>
+      </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      aria-label="Gaariga wax-iibsiga"
+      aria-hidden="true"
+    >
+      <div class="drawer-header">
+        <div>
+          <span class="eyebrow">DALABKAAGA</span>
+          <h2>Gaarigaaga</h2>
+        </div>
+        <button class="icon-button" id="close-cart" aria-label="Xir gaariga">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty">
+        <i class="bi bi-bag"></i>
+        <h3>Gaarigaagu waa madhan yahay</h3>
+        <p>Alaab ku dar si aad u bilowdo dalabkaaga.</p>
+        <button class="button button-dark" id="continue-shopping">
+          Alaabta eeg
+        </button>
+      </div>
+      <div class="cart-bottom" id="cart-bottom" hidden>
+        <div class="shipping-note" id="shipping-note"></div>
+        <div class="totals">
+          <span>Wadarta alaabta</span><strong id="subtotal">EBR 0</strong
+          ><span>Gaarsiin</span><strong id="delivery">EBR 300</strong
+          ><span class="grand-label">Wadarta guud</span
+          ><strong class="grand-total" id="total">EBR 300</strong>
+        </div>
+        <button class="button button-dark checkout-button" id="go-checkout">
+          Sii wad dalabka <i class="bi bi-arrow-right"></i></button
+        ><small class="demo-note"
+          ><i class="bi bi-info-circle"></i> Demo: lacag dhab ah lagama
+          qaadayo.</small
+        >
+      </div>
+    </aside>
+    <div class="modal-backdrop" id="checkout-backdrop">
+      <section
+        class="checkout-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="checkout-title"
+      >
+        <div class="drawer-header">
+          <div>
+            <span class="eyebrow">TALLAABADA UGU DAMBAYSA</span>
+            <h2 id="checkout-title">Xaqiiji dalabka</h2>
+          </div>
+          <button class="icon-button" id="close-checkout" aria-label="Xir">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <p class="checkout-intro">
+          Geli xogtaada si aan u muujinno xaqiijinta dalabka demo-ga ah.
+        </p>
+        <form id="checkout-form">
+          <label
+            >Magacaaga<input
+              name="name"
+              autocomplete="name"
+              required
+              maxlength="80"
+              placeholder="Magaca oo buuxa" /></label
+          ><label
+            >Lambarka telefoonka<input
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+              required
+              maxlength="24"
+              placeholder="+254 700 000 000" /></label
+          ><label
+            >Goobta gaarsiinta<input
+              name="location"
+              required
+              maxlength="120"
+              placeholder="Xaafadda ama deegaanka"
+          /></label>
+          <div class="checkout-total">
+            <span>Wadarta dalabka</span
+            ><strong id="checkout-total">KSh 0</strong>
+          </div>
+          <button class="button button-dark checkout-button" type="submit">
+            Xaqiiji dalabka <i class="bi bi-check2"></i>
+          </button>
+          <p class="demo-note">
+            <i class="bi bi-info-circle"></i> Tani waa demo. Xogta lama diro ama
+            lama kaydiyo, lacag-bixinna ma jirto.
+          </p>
+          <div id="order-message" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </div>
+    <div
+      class="toast-message"
+      id="toast-message"
+      role="status"
+      aria-live="polite"
+    ></div>
+    <script src="js/shop.js"></script>
+  </body>
+</html>
