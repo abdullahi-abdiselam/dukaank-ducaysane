@@ -1,6 +1,6 @@
-# Dukaan Yar
+# Dukaanka Ducaysane
 
-Dukaan Yar waa mini ecommerce demo lagu dhisay HTML, CSS iyo JavaScript.
+Dukaan ducaysane waa mini ecommerce lagu dhisay HTML, CSS iyo JavaScript.
 
 ## Sida loo furo
 
@@ -14,4 +14,3 @@ Fur `index.html` browser-ka, ama gal galka project-ka oo ku socodsii `npm start`
 - Xisaabinta wadarta iyo gaarsiinta Nairobi (KSh 300; bilaash marka alaabtu gaarto KSh 5,000)
 - Checkout demo ah oo xaqiijinaya dalabka shaashadda
 
-Dalabka iyo lacag-bixintu waa demo oo keliya. Xogta checkout-ka lama diro ama lama kaydiyo. Si aad u qaadato dalabyo dhab ah, waxaad u baahan tahay backend iyo adeeg lacag-bixin sida M-Pesa ama adeeg kale oo aad doorato. Alaabta iyo sawirradu waa tusaale; ku beddel xogta dukaankaaga.
